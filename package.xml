@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>urdf_drivetrain</name>
+  <version>0.1.0</version>
+  <description>
+    Reads the joint drivetrain (reflected inertia, friction, static breakaway) from the custom
+    &lt;drivetrain&gt; element of URDF joints, shared by the dynamics MPCs and the external force estimators.
+  </description>
+  <maintainer email="125959912+wei-hsuan-cheng@users.noreply.github.com">Wei-Hsuan Cheng</maintainer>
+  <license>BSD-3-Clause</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>ament_cmake_python</buildtool_depend>
+
+  <depend>tinyxml2_vendor</depend>
+
+  <test_depend>ament_cmake_gtest</test_depend>
+  <test_depend>ament_cmake_pytest</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
